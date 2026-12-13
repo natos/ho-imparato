@@ -29,7 +29,7 @@ next-env.d.ts
 # Lesson PDFs are copyrighted course material: local only, never commit or deploy.
 /resources
 # Local embedded dev database (contains players, passkeys, recovery hashes).
-/.pglite
+/.pglite*
 # Local Claude Code settings
 /.claude/settings.local.json
 

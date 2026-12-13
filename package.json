@@ -34,10 +34,10 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "drizzle-kit": "^0.31.11",
-    "eslint": "^9",
+    "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.5",
-    "typescript": "^7"
+    "typescript": "~6.0.3"
   },
   "overrides": {
     "zod": "^4.6.6",
